@@ -1,0 +1,153 @@
+/* Estilos específicos para la página de búsqueda de clientes */
+
+/* Contenedor principal */
+.buscar-cliente-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+/* Título de la sección */
+.section-title {
+    color: white;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Formulario de búsqueda */
+.buscar-form {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.search-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.search-button {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 0 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.search-button:hover {
+    background: #1976D2;
+}
+
+/* Resultados de búsqueda */
+.resultados-container {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.resultado-titulo {
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #eee;
+}
+
+.cliente-info {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.cliente-campo {
+    margin-bottom: 0.75rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.etiqueta {
+    font-weight: 600;
+    color: #555;
+    min-width: 120px;
+}
+
+.valor {
+    color: #333;
+}
+
+/* Mensaje de no resultados */
+.no-results {
+    text-align: center;
+    color: #666;
+    padding: 2rem;
+    font-style: italic;
+}
+
+/* Botones de acción */
+.acciones-cliente {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+}
+
+.btn-editar {
+    background: #FFC107;
+    color: #000;
+}
+
+.btn-eliminar {
+    background: #F44336;
+    color: white;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .search-container {
+        flex-direction: column;
+    }
+    
+    .search-button {
+        justify-content: center;
+        padding: 0.75rem;
+    }
+    
+    .cliente-campo {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    
+    .etiqueta {
+        min-width: auto;
+    }
+    
+    .acciones-cliente {
+        flex-direction: column;
+    }
+    
+    .acciones-cliente .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
